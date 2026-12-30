@@ -1,4 +1,4 @@
-# Hi, I'm Miriam 👋
+# Miriam Kuce
 
 ### Business Intelligence Graduate | Data & Analytics | Technology & Innovation
 
