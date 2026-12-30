@@ -4,9 +4,11 @@
 
 ## About Me
 
-I am a Business Intelligence graduate from the University of Skövde, Sweden, with a strong interest in data analytics, software development, artificial intelligence and digital innovation.
+Business Intelligence graduate from the University of Skövde, with hands-on experience in data analytics, database management, API development and business intelligence solutions.
 
-I enjoy solving complex problems, transforming data into actionable insights and developing technology-driven solutions.
+My interests lie in transforming complex data into meaningful insights and developing technical solutions that support business needs and data-driven decision-making.
+
+I am particularly interested in Business Intelligence, data engineering, system integration and artificial intelligence.
 
 ## Technical Skills
 
